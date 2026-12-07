@@ -1,5 +1,3 @@
-print("Chirag Agarwal")
-print("1WA24CS098")
 import heapq
 
 class Node:
