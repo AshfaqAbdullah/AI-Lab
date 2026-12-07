@@ -1,7 +1,3 @@
-print("Chirag Agarwal ")
-print("1WA24CS098")
-
-
 def dfs(start, goal):
     stack = [(start, [start])]
     visited = set()
